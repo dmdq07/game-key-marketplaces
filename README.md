@@ -467,6 +467,21 @@ Secondary marketplace similar to G2A with independent operation and competitive 
 
 **Getting Started:** Account creation requires email verification; guest checkout unavailable
 
+## **[SolomaxHub](https://solomaxhub.com)**
+
+Nigerian digital store selling gaming gift cards and mobile game top-ups priced in naira, aimed at gamers in Africa who don't have a dollar card for international stores.
+
+**Official Website:** [solomaxhub.com](https://solomaxhub.com)
+
+- Sells Steam and Xbox gift cards plus mobile top-ups such as PUBG Mobile UC and Free Fire diamonds, with prices shown in naira
+- Payment by Nigerian bank transfer or card, with an Android app on Google Play
+- Each product page shows its delivery method and warranty before checkout
+- **Why Choose This:** Most key marketplaces price in USD or EUR and need an international card. SolomaxHub lets buyers in Nigeria pay locally in naira, which removes card declines and foreign-exchange fees.
+
+**Ideal For:** Gamers in Nigeria and nearby countries who want to pay in naira without a dollar card
+
+**Getting Started:** Create a free account, pick the gift card or top-up amount, and pay in naira
+
 ## Comparison Table
 
 | Platform | Primary Model | Buyer Protection | Commission Rate | Cookie Duration |
